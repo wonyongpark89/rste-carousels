@@ -1,9 +1,9 @@
-# RSTE new-article check - 2026-11-16 03:06 UTC
+# RSTE new-article check - 2026-11-23 03:06 UTC
 
 - Run type: scheduled
 - Outcome: 0 new, 0 for manual review, 0 skipped.
 - Source tandf_rss: ok (121 items)
-- Source crossref: ok (7 works created since 2026-09-10)
+- Source crossref: ok (7 works created since 2026-09-17)
 - Nothing was published or queued. Buffer drafts, if any, are listed below.
 
 ## Newly detected articles
@@ -47,7 +47,21 @@
 
 ## Issue assignment noted (no new post)
 
-- None.
+- 10.1080/02635143.2025.2578308  [baseline]  Gavrilas - The challenges encountered by preschool and primary educators in implementing educational robotics  (online 2025-10-23) -> vol 44, issue 4
+- 10.1080/02635143.2025.2577160  [baseline]  Polat - Enhancing interdisciplinary STEM education through action research: implementing the POLAT algorithm for effective problem-solving  (online 2025-10-25) -> vol 44, issue 4
+- 10.1080/02635143.2025.2581049  [baseline]  Hong - The mediating role of cognitive, social and radical constructivism between hands-on making self-efficacy and motivation for continuous improvement in an iSTEM competition  (online 2025-10-30) -> vol 44, issue 4
+- 10.1080/02635143.2025.2578303  [baseline]  Birgili - Technology-enhanced “GipSci” approach in developing contexts performs well at
+                    interest
+                    and
+                    curiosity
+                    , yet, needs reinforcing at
+                    inquiry
+                    level  (online 2025-11-06) -> vol 44, issue 4
+- 10.1080/02635143.2025.2586564  [baseline]  Sultanova - Assessment tasks in STEM education: integrating Bloom’s Revised Taxonomy and Cognitive Load Theory  (online 2025-11-10) -> vol 44, issue 4
+- 10.1080/02635143.2025.2586627  [baseline]  Xu - Exploring high school students’ inquiry skills level and regional differences in STEM learning  (online 2025-11-11) -> vol 44, issue 4
+- 10.1080/02635143.2025.2586596  [baseline]  Saúde - The underrepresentation of Chemistry in the preferences of primary school teachers in Portugal: challenges and perspectives from a continuing professional development programme  (online 2025-11-11) -> vol 44, issue 4
+- 10.1080/02635143.2025.2587789  [baseline]  Ward - The effects of interactivity and game elements in science assessment  (online 2025-11-12) -> vol 44, issue 4
+- 10.1080/02635143.2025.2589331  [baseline]  Habiddin - Refining virtual laboratory on liquid–liquid extraction and thin-layer chromatography for building students’ laboratory skills  (online 2025-11-14) -> vol 44, issue 4
 
 ## Skipped this run
 
