@@ -1,0 +1,16 @@
+{
+  "started": "2026-11-30T03:05:43Z",
+  "scheduled": true,
+  "dry_run": false,
+  "first_run": false,
+  "sources": {
+    "tandf_rss": "ok (100 items)",
+    "crossref": "ok (7 works created since 2026-09-24)"
+  },
+  "new": [],
+  "manual": [],
+  "issue_assigned": [],
+  "skipped": [],
+  "outcome": "0 new, 0 for manual review, 0 skipped.",
+  "finished": "2026-11-30T03:06:07Z"
+}
