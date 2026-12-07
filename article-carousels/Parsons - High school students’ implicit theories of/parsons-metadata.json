@@ -1,0 +1,99 @@
+{
+  "doi": "10.1080/02635143.2011.594788",
+  "doi_url": "https://doi.org/10.1080/02635143.2011.594788",
+  "publisher_url": "http://www.tandfonline.com/doi/abs/10.1080/02635143.2011.594788",
+  "journal": "Research in Science & Technological Education",
+  "title": "High school students’ implicit theories of what facilitates science learning",
+  "type": "journal-article",
+  "published_online": "2011-11",
+  "published_print": "2011-11",
+  "volume": "29",
+  "issue": "3",
+  "pages": "257-274",
+  "authors": [
+    {
+      "name": "Eileen Carlton Parsons",
+      "given": "Eileen Carlton",
+      "family": "Parsons",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "School of Education, University of North Carolina at Chapel Hill, Chapel Hill, USA",
+      "affiliation_display": "University of North Carolina at Chapel Hill, USA",
+      "affiliation_source": "Printed on the article's first page (p. 257), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Rhea Miles",
+      "given": "Rhea",
+      "family": "Miles",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "Mathematics, Science, and Instructional Technology Education, East Carolina University, Greenville, USA",
+      "affiliation_display": "East Carolina University, USA",
+      "affiliation_source": "Printed on the article's first page (p. 257), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Michael Petersen",
+      "given": "Michael",
+      "family": "Petersen",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "School of Education, University of North Carolina at Chapel Hill, Chapel Hill, USA",
+      "affiliation_display": "University of North Carolina at Chapel Hill, USA",
+      "affiliation_source": "Printed on the article's first page (p. 257), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "Background: Research has primarily concentrated on adults' implicit theories about high quality science education for all students. Little work has considered the students' perspective. This study investigated high school students' implicit theories about what helped them learn science. Purpose: This study addressed (1) What characterizes high school students' implicit theories of what facilitates their learning of science?; (2) With respect to students' self-classifications as African American or European American and female or male, do differences exist in the students' implicit theories? Sample, design and methods: Students in an urban high school located in south-eastern United States were surveyed in 2006 about their thoughts on what helps them learn science. To confirm or disconfirm any differences, data from two different samples were analyzed. Responses of 112 African American and 118 European American students and responses from 297 European American students comprised the data for sample one and two, respectively. Results: Seven categories emerged from the deductive and inductive analyses of data: personal responsibility, learning arrangements, interest and knowledge, communication, student mastery, environmental responsiveness, and instructional strategies. Instructional strategies captured 82% and 80% of the data from sample one and two, respectively; consequently, this category was further subjected to Mann-Whitney statistical analysis at p < .05 to ascertain ethnic differences. Significant differences did not exist for ethnicity but differences between females and males in sample one and sample two emerged. Conclusions: African American and European American students' implicit theories about instructional strategies that facilitated their science learning did not significantly differ but female and male students' implicit theories about instructional strategies that helped them learn science significantly differed. Because students attend and respond to what they think and perceive to be important, addressing students' implicit theories may be one way to enhance science education reform.",
+    "source": "Article PDF, p. 257 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [
+    "high school",
+    "students",
+    "implicit theories",
+    "African American",
+    "European American",
+    "gender"
+  ],
+  "openalex_keywords": [
+    "mindset",
+    "science learning",
+    "high school students",
+    "teaching methods",
+    "student perceptions",
+    "African American students",
+    "European American students",
+    "gender differences",
+    "ethnic differences",
+    "science education reform",
+    "urban high schools"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2011.594788",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2011.594788",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, Vol. 29, No. 3, November 2011, pp. 257-274 (p. 257).",
+    "setting": "One urban high school (about 1600 students) in a medium-sized school district in the south-eastern US; surveyed in 2006; 844 of 1047 surveys answered the question on what helps them learn science (abstract; p. 261).",
+    "samples": "Sample one: 230 (112 African American, 118 European American); sample two: 297 European American (abstract; pp. 262, 264).",
+    "categories": "Seven categories; instructional strategies 82% (sample one) and 80% (sample two) of responses (abstract; p. 264). Five of seven categories concerned teachers (p. 264).",
+    "active_passive": "About 48% of implicit theories highlighted active methods and 52% passive ones (p. 264).",
+    "differences": "No significant difference by ethnicity (p = .38); significant gender differences in sample one (p = .02) and sample two (p = .04) (p. 268; Tables 4-5).",
+    "reform": "Students' belief that passive strategies help them can be problematic in implementing inquiry-based reform (p. 268)."
+  }
+}

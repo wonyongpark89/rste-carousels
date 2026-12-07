@@ -1,0 +1,87 @@
+{
+  "doi": "10.1080/02635143.2013.764516",
+  "doi_url": "https://doi.org/10.1080/02635143.2013.764516",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2013.764516",
+  "journal": "Research in Science & Technological Education",
+  "title": "Which form of assessment provides the best information about student performance in chemistry examinations?",
+  "type": "journal-article",
+  "published_online": "2013-02-08",
+  "published_print": "2013-04",
+  "volume": "31",
+  "issue": "1",
+  "pages": "49-65",
+  "authors": [
+    {
+      "name": "Ross D. Hudson",
+      "given": "Ross D.",
+      "family": "Hudson",
+      "orcid": null,
+      "affiliation_crossref": "Australian Council for Educational Research",
+      "affiliation_first": "Australian Council for Educational Research, Melbourne, Australia",
+      "affiliation_display": "Australian Council for Educational Research, Australia",
+      "affiliation_source": "Printed on the article's first page (p. 49), PDF supplied by the Editor (uploaded in chat, 2026-12-07).",
+      "affiliation_note": "Hudson is listed with a and b; the first listed (a) is used."
+    },
+    {
+      "name": "David F. Treagust",
+      "given": "David F.",
+      "family": "Treagust",
+      "orcid": null,
+      "affiliation_crossref": "Curtin University",
+      "affiliation_first": "Science and Mathematics Education Centre, Curtin University, Perth, Australia",
+      "affiliation_display": "Curtin University, Australia",
+      "affiliation_source": "Printed on the article's first page (p. 49), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "Background: This study developed from observations of apparent achievement differences between male and female chemistry performances in a state university entrance examination. Male students performed more strongly than female students, especially in higher scores. Apart from the gender of the students, two other important factors that might influence student performance were format of questions (short-answer or multiple-choice) and type of questions (recall or application). Purpose: The research question addressed in this study was: Is there a relationship between performance in state university entrance examinations in chemistry and school chemistry examinations and student gender, format of questions – multiple-choice or short-answer, and conceptual level – recall or application? Sample: The two sources of data were: (1) secondary analyses of five consecutive years' data published by the examining authority of chemistry examinations, and (2) tests conducted with 192 students which provided information about all aspects of the three variables (question format, question type and gender) under consideration. Design and methods: Both sources of data were analysed using ANOVA to compare means for the variables under consideration and the statistical significance of any differences. The data from the tests were also analysed using Rasch analysis to determine differences in gender performance. Results: When overall mean data are considered, both male and female students performed better on multiple-choice questions and recall questions than on short-answer questions and application questions, respectively. When overall mean data are considered, male students outperformed female students in both the university entrance and school tests, particularly in the higher scores. When data were analysed with Rasch, there was no statistically significant difference in performance between males and females of equal ability. Conclusions: Both male and female students generally perform better on multiple-choice questions than they do on short-answer questions. However, when the questions are matched in terms of difficulty (using Rasch analysis), the differences in performance between multiple-choice and short-answer are quite small. Rasch analysis showed that there was little difference in performance between males and females of equal ability. This study shows that a simple face-value score analysis of relative student performance – in this case, in chemistry – can be deceptive unless the actual abilities of the students concerned, as measured by a tool such as Rasch, are taken into consideration before reaching any conclusion.",
+    "source": "Article PDF, p. 49 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [
+    "chemistry",
+    "assessment",
+    "question type",
+    "gender"
+  ],
+  "openalex_keywords": [
+    "chemistry examinations",
+    "gender differences in student performance",
+    "multiple-choice questions",
+    "short-answer questions",
+    "Rasch analysis",
+    "college entrance examination",
+    "test format",
+    "student ability"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2013.764516",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2013.764516",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "title_display": "Which form of assessment provides the best information about student performance in chemistry examinations?",
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, 2013, Vol. 31, No. 1, pp. 49-65 (p. 49).",
+    "exams": "Past state university entrance (SUE) chemistry examinations, 2003-2007 (five consecutive years) (abstract; p. 52). The paper names no state; only the VCAA URL implies Victoria, so the slides say 'Australia' only (affiliations and p. 63 'within Australia').",
+    "sample": "Tests with 192 students (abstract; p. 53; p. 56: 99 males, 93 females). p. 52 says 197 participated in the sample test programme, and p. 58-59 give n=92 males, 90 females; only the abstract's 192 is used.",
+    "mc_vs_sa": "Both sexes performed better on multiple-choice than short-answer questions on overall means (abstract; Table 1; Table 4).",
+    "gender_raw": "Males outperformed females, particularly in the higher grades (abstract; p. 55; Table 2).",
+    "rasch": "No statistically significant difference between males and females of equal ability (abstract; pp. 61-63).",
+    "face_value": "A simple face-value score analysis can be deceptive unless actual abilities are considered (abstract).",
+    "selection": "Likely explanation: a greater proportion of higher-achieving males than females choose chemistry (pp. 62-63)."
+  }
+}
