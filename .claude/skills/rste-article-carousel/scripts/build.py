@@ -231,7 +231,7 @@ def affiliation_letters(authors):
 def author_line(authors, letters, show_letters):
     parts = []
     for a in authors:
-        name = html.escape(a["name"]).replace(" ", "&nbsp;")
+        name = glue_hyphens(html.escape(a["name"])).replace(" ", "&nbsp;")
         sup = f"<sup>{letters[a['affiliation_display']]}</sup>" if show_letters else ""
         parts.append(f'<span class="au">{name}{sup}</span>')
     if len(parts) == 1:

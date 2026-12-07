@@ -1,0 +1,80 @@
+{
+  "doi": "10.1080/02635140220130966",
+  "doi_url": "https://doi.org/10.1080/02635140220130966",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635140220130966",
+  "journal": "Research in Science & Technological Education",
+  "title": "Descriptive Categories and Structural Characteristics of Students' Conceptions: An exploration of the relationship",
+  "type": "journal-article",
+  "published_online": "2018-03-05",
+  "published_print": "2002-05",
+  "volume": "20",
+  "issue": "1",
+  "pages": "111-132",
+  "authors": [
+    {
+      "name": "Xiufeng Liu",
+      "given": "Xiufeng",
+      "family": "Liu",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "University of Prince Edward Island, Canada",
+      "affiliation_display": "University of Prince Edward Island, Canada",
+      "affiliation_source": "Printed on the article's first page (p. 111), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Jazlin Ebenezer",
+      "given": "Jazlin",
+      "family": "Ebenezer",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "University of Manitoba, Canada",
+      "affiliation_display": "University of Manitoba, Canada",
+      "affiliation_source": "Printed on the article's first page (p. 111), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "The purpose of this study was to explore the relationship between the descriptive categories and structural characteristics of students' conceptions so that a theoretical framework may be developed to explain and predict students' alternative conceptions in science. The data source for this study consisted of grade 7 and grade 12 students' written accounts of 'solutions'. The data were analysed independently by two research teams at two universities to develop the descriptive categories and to identify the structural characteristics of the students' conceptions. The descriptive categories were developed through a process of coding, grouping, and labelling; the structural characteristics were studied through identifying and examining clusters of concept networks. It was found that the relationships in the outer clusters of students' conceptions explain the lower category levels of students' conceptions, and the relationships in the inner clusters of students' conceptions explain the higher category levels. It was also found that students' conceptions progress from grade 7 to grade 12 by converging towards the category related to the characteristics of solutions (clustering relationships). The above findings suggest that structural characteristics in terms of types of relationship can explain students' conceptions in science, and thus may provide a theoretical framework for predicting students' alternative conceptions in science.",
+    "source": "Article PDF, p. 111 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [],
+  "openalex_keywords": [
+    "misconceptions",
+    "science misconceptions",
+    "student conceptions",
+    "descriptive categories",
+    "structural properties",
+    "conceptual networks",
+    "theoretical framework",
+    "science education"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635140220130966",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635140220130966",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "title_display": "Descriptive categories and structural characteristics of students' conceptions: an exploration of the relationship",
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, Vol. 20, No. 1, 2002, pp. 111-132 (p. 111 running head; cover page citation).",
+    "sample": "One grade 7 class of 24 students and one grade 12 chemistry class of 16 students, in two rural communities (p. 113).",
+    "data": "Students' written accounts of 'solutions' (abstract; p. 113).",
+    "method": "Descriptive categories by coding, grouping and labelling; structural characteristics via clusters in concept networks (digraphs), using Holley and Dansereau's types of relationship (abstract; pp. 113-116).",
+    "no_overlap": "Grade 7 conceptions in the lowest three categories; grade 12 from category 4 to 7; no overlap (p. 116).",
+    "characteristics": "Characteristic relationships are the critical quality distinguishing grade 7 from grade 12 students' cognitive structures (p. 129).",
+    "limitations": "Exploratory; writing only; two purposefully selected classes, cross-sectional (p. 131)."
+  }
+}

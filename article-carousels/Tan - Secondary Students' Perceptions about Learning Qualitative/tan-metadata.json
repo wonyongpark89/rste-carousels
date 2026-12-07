@@ -1,0 +1,101 @@
+{
+  "doi": "10.1080/02635140120087740",
+  "doi_url": "https://doi.org/10.1080/02635140120087740",
+  "publisher_url": "http://www.tandfonline.com/doi/full/10.1080/02635140120087740",
+  "journal": "Research in Science & Technological Education",
+  "title": "Secondary Students' Perceptions about Learning Qualitative Analysis in Inorganic Chemistry",
+  "type": "journal-article",
+  "published_online": "2010-08-25",
+  "published_print": "2001-11",
+  "volume": "19",
+  "issue": "2",
+  "pages": "223-234",
+  "authors": [
+    {
+      "name": "Kim-Chwee Daniel Tan",
+      "given": "Kim-Chwee Daniel",
+      "family": "Tan",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_display": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_source": "Printed on the article's first page (p. 223), PDF supplied by the Editor (uploaded in chat, 2026-12-07).",
+      "name_note": "Crossref gives family 'Daniel Tan'; the article cites 'K.-C.D. Tan' and the correspondence line 'Dr K.-C. Daniel Tan', so the family name is Tan."
+    },
+    {
+      "name": "Ngoh-Khang Goh",
+      "given": "Ngoh-Khang",
+      "family": "Goh",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_display": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_source": "Printed on the article's first page (p. 223), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Lian-Sai Chia",
+      "given": "Lian-Sai",
+      "family": "Chia",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_display": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_source": "Printed on the article's first page (p. 223), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "David F. Treagust",
+      "given": "David F.",
+      "family": "Treagust",
+      "orcid": null,
+      "affiliation_crossref": null,
+      "affiliation_first": "National Key Centre for School Science and Mathematics, Curtin University of Technology, Australia",
+      "affiliation_display": "Curtin University of Technology, Australia",
+      "affiliation_source": "Printed on the article's first page (p. 223), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "Grade 10 students in Singapore find qualitative analysis one of the more difficult topics in their external examinations. Fifty-one grade 10 students (15–17 years old) from three schools were interviewed to investigate their perceptions about learning qualitative analysis and the aspects of qualitative analysis they found difficult. The results showed that students found qualitative analysis tedious, difficult to understand and found the practical sessions unrelated to what they learned in class. They also believed that learning qualitative analysis required a great amount of memory work. It is proposed that their difficulties may arise from not knowing explicitly what is required in qualitative analysis, the content of qualitative analysis, the lack of motivation to understand qualitative analysis, cognitive overloading, and the lack of mastery of the required process skills.",
+    "source": "Article PDF, p. 223 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [],
+  "openalex_keywords": [
+    "qualitative analysis",
+    "inorganic chemistry",
+    "student perceptions",
+    "high school students",
+    "chemistry education",
+    "learning difficulties",
+    "cognitive overload",
+    "process skills",
+    "practical work",
+    "memory work",
+    "student motivation"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635140120087740",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635140120087740",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "title_display": "Secondary students' perceptions about learning qualitative analysis in inorganic chemistry",
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, Vol. 19, No. 2, 2001, pp. 223-234 (p. 223 running head).",
+    "sample": "51 grade 10 students (15-17 years old) from three Singapore secondary schools, interviewed in pairs or threes (abstract; p. 224, Table I).",
+    "table_II": "Of 51: 26 unexpected/non-tallying/uncertain results; 21 did not know the purpose of procedures or what results to expect; 14 QA mainly memory work (Table II, p. 225). The text on p. 228 says 'Sixteen students' for memory work, so only the Table II figure is used.",
+    "drill": "'Drill and practice' for practical examinations pays off in results but works against understanding (p. 231)."
+  }
+}
