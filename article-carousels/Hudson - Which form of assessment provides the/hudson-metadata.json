@@ -83,5 +83,12 @@
     "rasch": "No statistically significant difference between males and females of equal ability (abstract; pp. 61-63).",
     "face_value": "A simple face-value score analysis can be deceptive unless actual abilities are considered (abstract).",
     "selection": "Likely explanation: a greater proportion of higher-achieving males than females choose chemistry (pp. 62-63)."
+  },
+  "buffer": {
+    "post_id": "6b1604ab16d4a81b5a07e2ee",
+    "status": "scheduled",
+    "due_at": "2027-04-20T14:00Z",
+    "channel": "Research in Science & Technological Education (LinkedIn Page)",
+    "approved": "Editor approved in chat, 2026-12-07 ('send all to buffer'), including Claude's draft page 3 and caption"
   }
 }

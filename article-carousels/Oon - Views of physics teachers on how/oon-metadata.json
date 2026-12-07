@@ -73,5 +73,12 @@
     "question": "Open-ended: 'Suggest one way in which more students can be encouraged to study physics at the university' (p. 279).",
     "categories": "11 categories after collapsing 14 (p. 280). Highest weightings: review of school physics curriculum 0.24, publicizing diverse career opportunities 0.19 (Table 2; Figure 1).",
     "top_five": "Curriculum review, making teaching fun, career prospects, publicizing careers, enrichment programmes accounted for 75% of all recommendations (p. 281)."
+  },
+  "buffer": {
+    "post_id": "6b1604a4e73672f5f7d8b32c",
+    "status": "scheduled",
+    "due_at": "2027-03-16T15:00Z",
+    "channel": "Research in Science & Technological Education (LinkedIn Page)",
+    "approved": "Editor approved in chat, 2026-12-07 ('send all to buffer'), including Claude's draft page 3 and caption"
   }
 }
