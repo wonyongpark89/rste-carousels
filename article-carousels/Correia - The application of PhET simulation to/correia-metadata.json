@@ -1,0 +1,138 @@
+{
+  "doi": "10.1080/02635143.2018.1487834",
+  "doi_url": "https://doi.org/10.1080/02635143.2018.1487834",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2018.1487834",
+  "journal": "Research in Science & Technological Education",
+  "title": "The application of PhET simulation to teach gas behavior on the submicroscopic level: secondary school students’ perceptions",
+  "type": "journal-article",
+  "published_online": "2018-06-29",
+  "published_print": "2019-04-03",
+  "volume": "37",
+  "issue": "2",
+  "pages": "193-217",
+  "authors": [
+    {
+      "name": "Ana-Paula Correia",
+      "given": "Ana-Paula",
+      "family": "Correia",
+      "orcid": "https://orcid.org/0000-0003-0806-7835",
+      "affiliation_crossref": "Educational Studies Department, The Ohio State University, Columbus, Ohio, USA",
+      "affiliation_first": "Educational Studies Department, The Ohio State University, Columbus, Ohio, USA",
+      "affiliation_display": "The Ohio State University, USA",
+      "affiliation_source": "Printed on the article's first page (p. 193), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Natalya Koehler",
+      "given": "Natalya",
+      "family": "Koehler",
+      "orcid": "https://orcid.org/0000-0003-3199-8531",
+      "affiliation_crossref": "International Institute for Innovative Instruction, Franklin University, Columbus, Ohio, USA",
+      "affiliation_first": "International Institute for Innovative Instruction, Franklin University, Columbus, Ohio, USA",
+      "affiliation_display": "Franklin University, USA",
+      "affiliation_source": "Printed on the article's first page (p. 193), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Ann Thompson",
+      "given": "Ann",
+      "family": "Thompson",
+      "orcid": null,
+      "affiliation_crossref": "School of Education, Iowa State University, Ames, Iowa, USA",
+      "affiliation_first": "School of Education, Iowa State University, Ames, Iowa, USA",
+      "affiliation_display": "Iowa State University, USA",
+      "affiliation_source": "Printed on the article's first page (p. 193), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Gary Phye",
+      "given": "Gary",
+      "family": "Phye",
+      "orcid": null,
+      "affiliation_crossref": "School of Education, Iowa State University, Ames, Iowa, USA",
+      "affiliation_first": "School of Education, Iowa State University, Ames, Iowa, USA",
+      "affiliation_display": "Iowa State University, USA",
+      "affiliation_source": "Printed on the article's first page (p. 193), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "Background: A multimedia software designed as a Computer-Assisted Scaffolding system was used to teach gas behavior on the submicroscopic level using Physics Education Technology Project (PhET) simulation. PhET is a set of interactive, research-based science and mathematics online simulations (https://phet.colorado.edu/). Purpose: The purpose was to investigate secondary school students' perceptions of the simulation-based learning system and how it supported their cognitive processing of chemistry target concepts. Identifying its most (and least) helpful features and instructional strategies was also an objective of this study. Simulation-based learning system description: The Computer-Assisted Scaffolding system combined with the PhET simulation (Program) were meant to facilitate learners' conceptual understanding of gas behavior on the submicroscopic level, which would serve as a foundation for learning gas laws on the macroscopic and symbolic level. Chemistry target concepts included causes for gas pressure, relationship between gas pressure and volume/temperature changes, and relationship between gas pressure and the number of particles. Sample: One hundred and fourteen secondary school students participated in this study as part of their science curriculum. Design and methods: Data on the students' perceptions of the overall learning experience and specific Program features were collected and analyzed. Students responded to three open-ended questions and provided ratings of the Program features, such as pop-up explanations, images, model explorations, guiding questions, diagrams and feedback. They used a paper-based survey that was administered during the last 8 min of class. Results: The results provide preliminary evidence of the benefits of this approach in chemistry education. For instance, the changing variables in the simulation helped students understand gas behavior, the multiple images and working with the simulation lab helped students visualize gas behavior, and the design of the system made it easy for students to understand gas behavior on the submicroscopic level. Conclusions: The vast majority of the students reported a positive learning experience and described it as worth spending their time.",
+    "sections": [
+      {
+        "heading": "Background",
+        "text": "A multimedia software designed as a Computer-Assisted Scaffolding system was used to teach gas behavior on the submicroscopic level using Physics Education Technology Project (PhET) simulation. PhET is a set of interactive, research-based science and mathematics online simulations (https://phet.colorado.edu/)."
+      },
+      {
+        "heading": "Purpose",
+        "text": "The purpose was to investigate secondary school students' perceptions of the simulation-based learning system and how it supported their cognitive processing of chemistry target concepts. Identifying its most (and least) helpful features and instructional strategies was also an objective of this study."
+      },
+      {
+        "heading": "Simulation-based learning system description",
+        "text": "The Computer-Assisted Scaffolding system combined with the PhET simulation (Program) were meant to facilitate learners' conceptual understanding of gas behavior on the submicroscopic level, which would serve as a foundation for learning gas laws on the macroscopic and symbolic level. Chemistry target concepts included causes for gas pressure, relationship between gas pressure and volume/temperature changes, and relationship between gas pressure and the number of particles."
+      },
+      {
+        "heading": "Sample",
+        "text": "One hundred and fourteen secondary school students participated in this study as part of their science curriculum."
+      },
+      {
+        "heading": "Design and methods",
+        "text": "Data on the students' perceptions of the overall learning experience and specific Program features were collected and analyzed. Students responded to three open-ended questions and provided ratings of the Program features, such as pop-up explanations, images, model explorations, guiding questions, diagrams and feedback. They used a paper-based survey that was administered during the last 8 min of class."
+      },
+      {
+        "heading": "Results",
+        "text": "The results provide preliminary evidence of the benefits of this approach in chemistry education. For instance, the changing variables in the simulation helped students understand gas behavior, the multiple images and working with the simulation lab helped students visualize gas behavior, and the design of the system made it easy for students to understand gas behavior on the submicroscopic level."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "The vast majority of the students reported a positive learning experience and described it as worth spending their time."
+      }
+    ],
+    "source": "Article PDF, p. 193 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [
+    "Simulations",
+    "chemistry",
+    "design-based research",
+    "multimedia"
+  ],
+  "openalex_keywords": [
+    "PhET simulation",
+    "gas behavior",
+    "submicroscopic level",
+    "simulation-based training",
+    "high school students",
+    "student perceptions",
+    "gas laws",
+    "gas pressure",
+    "conceptual understanding",
+    "chemistry education",
+    "instructional design"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2018.1487834",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2018.1487834",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, 2019, Vol. 37, No. 2, pp. 193-217 (p. 193); published online 29 June 2018.",
+    "sample": "114 twelfth-grade students, five classes, a large high school in a US Midwestern college town (pp. 200, 205).",
+    "program": "Flash-based Computer-Assisted Scaffolding system built around the PhET gas laws simulation; four steps: predictions, checking, reflection, explanation (pp. 201-204). Five 45-minute lessons over two weeks, one per class (p. 205).",
+    "themes": "Changing variables helped understand gas behavior (71 respondents); graphics and simulation helped visualise (36); design made it easy (34) (p. 206; Table 4). Respondent base for open-ended answers given as 109 (p. 205) and 119 (Appendix C), so only counts, not percentages, of themes are safe.",
+    "ratings": "Mean ratings out of 5: simulations 4.7, images 4.2, pop-up explanations 3.9, elaborated feedback 3.8, guiding questions 3.7 (Table 6, p. 208).",
+    "recommend": "85% would strongly recommend (48) or recommend (49) the Program; 42.5% and 42.6% (pp. 208).",
+    "conceptual_change": "A 50% increase in students answering the before/after gas-pressure question correctly (p. 208); 'the Program helped 50% of students grasp...' (p. 209). No control group; findings described by the authors as preliminary evidence (abstract).",
+    "caution": "Perception study: no comparison group, self-report survey in the last 8 minutes of class; the program was built in Flash, now discontinued (p. 201)."
+  }
+}

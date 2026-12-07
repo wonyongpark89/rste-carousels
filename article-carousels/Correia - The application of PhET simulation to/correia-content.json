@@ -1,0 +1,25 @@
+{
+  "doi": "10.1080/02635143.2018.1487834",
+  "series": "archive",
+  "pages": {
+    "contribution": [
+      "Correia, Koehler, Thompson and Phye built a scaffolded lesson around ==a PhET gas laws simulation==, used with 114 US secondary students.",
+      "Students said ==changing variables in the simulation== helped them most to understand gas behaviour.",
+      "Simulations were the top-rated feature, and ==85% would recommend== the program to others."
+    ],
+    "today": [
+      "The authors stressed that simulations work best with ==coaching, scaffolding and feedback==, not on their own.",
+      "==Free interactive simulations== like PhET are now a familiar part of many science classrooms.",
+      "How can teachers make sure students ==explore with purpose==, not just click around?"
+    ]
+  },
+  "caption": {
+    "text": "🎈 𝐂𝐚𝐧 𝐬𝐭𝐮𝐝𝐞𝐧𝐭𝐬 𝐬𝐞𝐞 𝐰𝐡𝐚𝐭 𝐠𝐚𝐬 𝐩𝐚𝐫𝐭𝐢𝐜𝐥𝐞𝐬 𝐚𝐫𝐞 𝐝𝐨𝐢𝐧𝐠? In this 2019 article, Ana-Paula Correia, Natalya Koehler, Ann Thompson and Gary Phye built a scaffolded lesson around a PhET gas laws simulation for 114 US secondary students. Students said 𝗰𝗵𝗮𝗻𝗴𝗶𝗻𝗴 𝘃𝗮𝗿𝗶𝗮𝗯𝗹𝗲𝘀 𝗶𝗻 𝘁𝗵𝗲 𝘀𝗶𝗺𝘂𝗹𝗮𝘁𝗶𝗼𝗻 helped them understand gas behaviour, and 𝟴𝟱% 𝘄𝗼𝘂𝗹𝗱 𝗿𝗲𝗰𝗼𝗺𝗺𝗲𝗻𝗱 𝗶𝘁 to others. https://doi.org/10.1080/02635143.2018.1487834\n\n#FromTheArchive #RSTE #ScienceEducation #ChemistryEducation #PhET #Simulations #EdTech #SecondarySchool",
+    "long_text": null
+  },
+  "source_notes": {
+    "contribution": "PDF: 114 secondary students, program around PhET gas laws simulation (abstract; pp. 200-201, 205); changing variables was the most common theme, 71 respondents (p. 206, Table 4); simulations rated highest, 4.7/5 (Table 6); 85% recommend (p. 208).",
+    "today": "Bullet 1 condenses the authors' own point (p. 209: simulations do not yield gains in isolation; coaching, scaffolding, feedback and debriefing are critical). Bullets 2-3 are a DRAFT reflection written by Claude for the Editor to confirm or replace.",
+    "caption": "House caption style; facts from the abstract, Table 4 and p. 208. Question drafted by Claude. British spelling 'behaviour' in Claude's own text; the published title keeps 'behavior'."
+  }
+}
