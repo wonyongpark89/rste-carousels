@@ -97,5 +97,12 @@
     "sample": "51 grade 10 students (15-17 years old) from three Singapore secondary schools, interviewed in pairs or threes (abstract; p. 224, Table I).",
     "table_II": "Of 51: 26 unexpected/non-tallying/uncertain results; 21 did not know the purpose of procedures or what results to expect; 14 QA mainly memory work (Table II, p. 225). The text on p. 228 says 'Sixteen students' for memory work, so only the Table II figure is used.",
     "drill": "'Drill and practice' for practical examinations pays off in results but works against understanding (p. 231)."
+  },
+  "buffer": {
+    "post_id": "6b160098e154bdb5d437943c",
+    "status": "scheduled",
+    "due_at": "2027-01-19T15:00Z",
+    "channel": "Research in Science & Technological Education (LinkedIn Page)",
+    "approved": "Editor approved in chat, 2026-12-07, including Claude's draft page 3 and caption"
   }
 }
