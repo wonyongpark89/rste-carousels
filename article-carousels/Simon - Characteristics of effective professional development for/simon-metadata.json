@@ -1,0 +1,104 @@
+{
+  "doi": "10.1080/02635143.2011.543798",
+  "doi_url": "https://doi.org/10.1080/02635143.2011.543798",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2011.543798",
+  "journal": "Research in Science & Technological Education",
+  "title": "Characteristics of effective professional development for early career science teachers",
+  "type": "journal-article",
+  "published_online": "2011-03-11",
+  "published_print": "2011-04",
+  "volume": "29",
+  "issue": "1",
+  "pages": "5-23",
+  "authors": [
+    {
+      "name": "Shirley Simon",
+      "given": "Shirley",
+      "family": "Simon",
+      "orcid": null,
+      "affiliation_crossref": "University of London",
+      "affiliation_first": "Institute of Education, University of London, London, UK",
+      "affiliation_display": "Institute of Education, University of London, UK",
+      "affiliation_source": "Printed on the article's first page (p. 5), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Sandra Campbell",
+      "given": "Sandra",
+      "family": "Campbell",
+      "orcid": null,
+      "affiliation_crossref": "University of London",
+      "affiliation_first": "Institute of Education, University of London, London, UK",
+      "affiliation_display": "Institute of Education, University of London, UK",
+      "affiliation_source": "Printed on the article's first page (p. 5), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Sally Johnson",
+      "given": "Sally",
+      "family": "Johnson",
+      "orcid": null,
+      "affiliation_crossref": "University of London",
+      "affiliation_first": "Institute of Education, University of London, London, UK",
+      "affiliation_display": "Institute of Education, University of London, UK",
+      "affiliation_source": "Printed on the article's first page (p. 5), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Fani Stylianidou",
+      "given": "Fani",
+      "family": "Stylianidou",
+      "orcid": null,
+      "affiliation_crossref": "University of London",
+      "affiliation_first": "Institute of Education, University of London, London, UK",
+      "affiliation_display": "Institute of Education, University of London, UK",
+      "affiliation_source": "Printed on the article's first page (p. 5), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "The research reported here set out to investigate the features in schools and science departments that were seen as effective in contributing to the continuing professional development (CPD) of early career science teachers. Ten schools took part in the study, selected on the basis of their reputation for having effective CPD practices. To gain different perspectives from within the organisations we conducted interviews with senior members of staff, heads of science departments and early career teachers. A thematic analysis of the interviews is presented, drawing on findings from across the 10 schools, and exemplified in more detail by a vignette to show specific features of effective CPD practice. The study has revealed a wealth of practice across the 10 schools, which included a focus on broadening experience beyond the classroom, having an open, sharing, non-threatening culture and systemic procedures for mentoring and support that involved ring-fenced budgets. The schools also deployed staff judiciously in critical roles that model practice and motivate early career science teachers. Early career teachers were concerned primarily with their overall development as teachers, though some science specific examples such as observing practical work and sessions to address subject knowledge were seen as important.",
+    "source": "Article PDF, p. 5 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [
+    "professional development",
+    "mentoring",
+    "science teachers",
+    "sharing culture"
+  ],
+  "openalex_keywords": [
+    "novice teachers",
+    "continuing professional development",
+    "science teachers",
+    "mentoring",
+    "school culture",
+    "science departments",
+    "teacher support",
+    "content knowledge"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2011.543798",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2011.543798",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, Vol. 29, No. 1, April 2011, pp. 5-23 (p. 5).",
+    "sample": "10 London schools (from 35 identified, 18 selected), reputed for effective CPD by official inspection (p. 10, Table 1); semi-structured interviews with senior managers or CPD coordinators, heads of science, subject mentors, recently qualified teachers and, where possible, pre-service teachers (p. 11).",
+    "themes": "Six themes: broadening experience; capacity building; supportive systems and structures; an open sharing culture; mentoring and coaching; critical roles (pp. 14-18).",
+    "ring_fenced": "Ring-fenced budgets for mentoring and support (abstract; p. 16); School J: £750 per early career teacher (p. 18).",
+    "observation": "Peer observation emphasised by most teachers as a source of effective CPD (p. 17; p. 20).",
+    "overall_development": "Early career teachers concerned primarily with overall development as teachers (abstract; pp. 13-14).",
+    "culture": "Effective CPD for science teachers is related to school cultural practices; hard to disentangle from wider school culture (p. 20); external courses unlikely to initiate fundamental change (p. 22)."
+  }
+}

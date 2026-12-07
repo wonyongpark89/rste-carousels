@@ -1,0 +1,72 @@
+{
+  "doi": "10.1080/02635143.2010.533265",
+  "doi_url": "https://doi.org/10.1080/02635143.2010.533265",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2010.533265",
+  "journal": "Research in Science & Technological Education",
+  "title": "Using metaphors to investigate the personal frameworks of pre-service science teachers as they experience a science in society course",
+  "type": "journal-article",
+  "published_online": "2011-03-11",
+  "published_print": "2011-04",
+  "volume": "29",
+  "issue": "1",
+  "pages": "71-90",
+  "authors": [
+    {
+      "name": "Todd Campbell",
+      "given": "Todd",
+      "family": "Campbell",
+      "orcid": null,
+      "affiliation_crossref": "Utah State University",
+      "affiliation_first": "School of Teacher Education and Leadership, Utah State University, Logan, USA",
+      "affiliation_display": "Utah State University, USA",
+      "affiliation_source": "Printed on the article's first page (p. 71), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "This research presents a multiple case study investigating the personal frameworks of pre-service science teachers as they experience a science in society course. Through examining the metaphors employed by the participants' student experiences were illuminated. These experiences revealed shifts in frameworks over time that were more consistent with the nature of science in many ways. In addition, resilient metaphors also emerged based on ideas students had regarding science and religion. The shifts in metaphors reveal the benefits of the science in society course for shaping views about the nature of science, while the resilient metaphors highlight the need for more focus beyond the one science in society course, so that the pre-service science teachers continue to grow professionally.",
+    "source": "Article PDF, p. 71 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [
+    "science",
+    "technology",
+    "society instructional methods"
+  ],
+  "openalex_keywords": [
+    "pre-service science teachers",
+    "metaphor",
+    "nature of science",
+    "science and religion",
+    "teacher professional development",
+    "professional development",
+    "student experience"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2010.533265",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2010.533265",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliation (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, Vol. 29, No. 1, April 2011, pp. 71-90 (p. 71).",
+    "sample": "The only four pre-service science teacher education students enrolled in a 16-week science in society course, 2006, public university in the western US (p. 73).",
+    "method": "Qualitative multiple case study; naturally occurring metaphors from assignments, weblogs, transcripts, surveys, emails; VNOS-C pre and post (pp. 73, 77-79).",
+    "shifts": "New or refined metaphors (problem-solver, teams, messy; walker, political activist) aligned with more sophisticated views of science (p. 88).",
+    "resilient": "Resilient metaphors about science and religion (partnership, godly) did not allow convergent thinking (pp. 88-89).",
+    "vnos_table_10": "Informed participants pre to post: tentative 1->3, subjectivity 2->3, inference 3->4, theories and laws 0->2; no gains in empirical (2), social and cultural (1), creative (3), scientific method myth (4) (Table 10, p. 88).",
+    "caution": "The course's whole-class action treated a possible autism-vaccination link as supported (students produced an informational brochure and a screening survey drawing on Singh 2004) (pp. 76-77). Not mentioned on the slides."
+  }
+}
