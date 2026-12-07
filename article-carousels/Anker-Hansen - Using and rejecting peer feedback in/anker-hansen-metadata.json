@@ -1,0 +1,106 @@
+{
+  "doi": "10.1080/02635143.2018.1557628",
+  "doi_url": "https://doi.org/10.1080/02635143.2018.1557628",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2018.1557628",
+  "journal": "Research in Science & Technological Education",
+  "title": "Using and rejecting peer feedback in the science classroom: a study of students’ negotiations on how to use peer feedback when designing experiments",
+  "type": "journal-article",
+  "published_online": "2019-01-04",
+  "published_print": "2019-07-03",
+  "volume": "37",
+  "issue": "3",
+  "pages": "346-365",
+  "authors": [
+    {
+      "name": "Jens Anker-Hansen",
+      "given": "Jens",
+      "family": "Anker-Hansen",
+      "orcid": null,
+      "affiliation_crossref": "Swedish National Agency for Education, Stockholm, Sweden",
+      "affiliation_first": "Swedish National Agency for Education, Stockholm, Sweden",
+      "affiliation_display": "Swedish National Agency for Education, Sweden",
+      "affiliation_source": "Printed on the article's first page (p. 346), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "Maria Andrée",
+      "given": "Maria",
+      "family": "Andrée",
+      "orcid": null,
+      "affiliation_crossref": "Department of Mathematics and Science Education, Stockholm University, Stockholm, Sweden",
+      "affiliation_first": "Department of Mathematics and Science Education, Stockholm University, Stockholm, Sweden",
+      "affiliation_display": "Stockholm University, Sweden",
+      "affiliation_source": "Printed on the article's first page (p. 346), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "Background: Research on peer assessment has noted ambiguity among students in using peer assessment for improving their work. Previous research has explained this in terms of deficits in the student feedback, or differences in student views of what counts as high-quality work. Purpose: This study frames peer assessment as a social process in the science classroom. The aim is to explore peer assessment in science education as social practice in order to contribute to an understanding of the affordances and constraints of using peer assessment as a learning tool in science education. Design and Method: The study was conducted in four lower secondary school classes, school years 8 and 9, in two different schools. An intervention study was designed focussing on the topic of experimental design. It involved the students in a process of peer assessment where they designed experiments individually, and then exchanged their designs, conducted each other's experiments, provided feedback to each other and revised their original design after discussing the feedback in groups. Data were collected in the form of audio recordings of student discussions and written work. Results: The results show that, although not all peer feedback resulted in revisions, peer feedback was useful to the students in group interaction when negotiating quality in their work. Conclusions: To conclude, the potential for using peer assessment in science education should not only be evaluated through the students' revisions but also in terms of in what ways the feedback constitutes interactional resources for defining quality in student work.",
+    "sections": [
+      {
+        "heading": "Background",
+        "text": "Research on peer assessment has noted ambiguity among students in using peer assessment for improving their work. Previous research has explained this in terms of deficits in the student feedback, or differences in student views of what counts as high-quality work."
+      },
+      {
+        "heading": "Purpose",
+        "text": "This study frames peer assessment as a social process in the science classroom. The aim is to explore peer assessment in science education as social practice in order to contribute to an understanding of the affordances and constraints of using peer assessment as a learning tool in science education."
+      },
+      {
+        "heading": "Design and Method",
+        "text": "The study was conducted in four lower secondary school classes, school years 8 and 9, in two different schools. An intervention study was designed focussing on the topic of experimental design. It involved the students in a process of peer assessment where they designed experiments individually, and then exchanged their designs, conducted each other's experiments, provided feedback to each other and revised their original design after discussing the feedback in groups. Data were collected in the form of audio recordings of student discussions and written work."
+      },
+      {
+        "heading": "Results",
+        "text": "The results show that, although not all peer feedback resulted in revisions, peer feedback was useful to the students in group interaction when negotiating quality in their work."
+      },
+      {
+        "heading": "Conclusions",
+        "text": "To conclude, the potential for using peer assessment in science education should not only be evaluated through the students' revisions but also in terms of in what ways the feedback constitutes interactional resources for defining quality in student work."
+      }
+    ],
+    "source": "Article PDF, p. 346 (PDF supplied by the Editor (uploaded in chat, 2026-12-07))"
+  },
+  "publisher_keywords": [
+    "Experiment",
+    "feedback",
+    "inquiry",
+    "peer assessment",
+    "science education"
+  ],
+  "openalex_keywords": [
+    "peer assessment",
+    "peer feedback",
+    "experimental design",
+    "science education",
+    "junior high school",
+    "social practices",
+    "group interaction",
+    "interactional resources"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2018.1557628",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2018.1557628",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor (open access, CC BY-NC-ND)",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, 2019, Vol. 37, No. 3, pp. 346-365 (p. 346). Published online 4 Jan 2019; open access.",
+    "setting": "Four lower secondary classes (one year 8 class of 17; three year 9 classes of 24, 29 and 28), two schools in Sweden (p. 352).",
+    "task": "Students designed an experiment comparing two breakfasts' effect on a physical exercise; designs exchanged, peers conducted each other's experiments, wrote feedback, then groups of 3 to 7 discussed revisions (pp. 351-352).",
+    "revisions": "Table 2 (p. 354): 79% altered from first to second version; 52% used feedback received; 54% used feedback they had given to peers; 10% used suggestions only from group discussions. Text: 'approximately four-fifth', 'Half', 'about as many'. Table 2 is mis-titled 'Model for students' experimental design' in the published article.",
+    "trajectories": "Three trajectories: supporting a decision to disregard feedback; emphasising use of feedback; redefining quality of a 'good experimental design' (p. 355).",
+    "argument": "Potential of PA should not only be evaluated through revisions; students' use of feedback relates to whether they share its purpose (pp. 362)."
+  }
+}
