@@ -1,0 +1,77 @@
+{
+  "doi": "10.1080/02635143.2010.501749",
+  "doi_url": "https://doi.org/10.1080/02635143.2010.501749",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2010.501749",
+  "journal": "Research in Science & Technological Education",
+  "title": "Views of physics teachers on how to address the declining enrolment in physics at the university level",
+  "type": "journal-article",
+  "published_online": "2010-09-22",
+  "published_print": "2010-11",
+  "volume": "28",
+  "issue": "3",
+  "pages": "277-289",
+  "authors": [
+    {
+      "name": "Pey-Tee Oon",
+      "given": "Pey-Tee",
+      "family": "Oon",
+      "orcid": null,
+      "affiliation_crossref": "a   National Institute of Education , Nanyang Technological University ,  Singapore",
+      "affiliation_first": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_display": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_source": "Printed on the article's first page (p. 277), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    },
+    {
+      "name": "R. Subramaniam",
+      "given": "R.",
+      "family": "Subramaniam",
+      "orcid": null,
+      "affiliation_crossref": "a   National Institute of Education , Nanyang Technological University ,  Singapore",
+      "affiliation_first": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_display": "National Institute of Education, Nanyang Technological University, Singapore",
+      "affiliation_source": "Printed on the article's first page (p. 277), PDF supplied by the Editor (uploaded in chat, 2026-12-07)."
+    }
+  ],
+  "abstract": {
+    "text": "Teachers’ views are worth hearing in order to get ideas on how to address the trend of declining enrolment in physics at the university level, which is regarded as a global problem. This study explores physics teachers’ views on how to encourage more students to study physics at the university level. A sample of 166 physics teachers in Singapore schools was surveyed through an open-ended question survey. Their responses were analyzed qualitatively. Findings indicate that 11 categories emerged from the data. In particular, the categories on review of the physics curriculum and publicizing of the diversity of career opportunities available for physics graduates ranked highly. Some insights into possible ways to address the declining enrolment in physics at the university level are presented.",
+    "source": "Article PDF, p. 277 (PDF supplied by the Editor (uploaded in chat, 2026-12-07)); matches the printed abstract"
+  },
+  "publisher_keywords": [
+    "teachers' views",
+    "declining physics enrolment",
+    "Singapore"
+  ],
+  "openalex_keywords": [
+    "university physics education",
+    "teacher perceptions",
+    "curriculum review",
+    "Singapore schools"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2010.501749",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2010.501749",
+      "retrieved": "2026-12-07"
+    },
+    {
+      "what": "affiliations (as printed), abstract, keywords, full text",
+      "url": "PDF supplied by the Editor",
+      "retrieved": "2026-12-07",
+      "method": "PDF supplied by the Editor (uploaded in chat, 2026-12-07)"
+    }
+  ],
+  "missing": [],
+  "series": "archive",
+  "verified_facts": {
+    "issue": "Research in Science & Technological Education, Vol. 28, No. 3, November 2010, pp. 277-289 (p. 277).",
+    "sample": "166 physics teachers in Singapore: 151 secondary, 15 junior college (p. 279, Table 1).",
+    "question": "Open-ended: 'Suggest one way in which more students can be encouraged to study physics at the university' (p. 279).",
+    "categories": "11 categories after collapsing 14 (p. 280). Highest weightings: review of school physics curriculum 0.24, publicizing diverse career opportunities 0.19 (Table 2; Figure 1).",
+    "top_five": "Curriculum review, making teaching fun, career prospects, publicizing careers, enrichment programmes accounted for 75% of all recommendations (p. 281)."
+  }
+}
