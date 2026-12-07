@@ -1,9 +1,9 @@
-# RSTE new-article check - 2026-11-30 03:06 UTC
+# RSTE new-article check - 2026-12-07 03:05 UTC
 
 - Run type: scheduled
 - Outcome: 0 new, 0 for manual review, 0 skipped.
 - Source tandf_rss: ok (100 items)
-- Source crossref: ok (7 works created since 2026-09-24)
+- Source crossref: ok (6 works created since 2026-10-01)
 - Nothing was published or queued. Buffer drafts, if any, are listed below.
 
 ## Newly detected articles
