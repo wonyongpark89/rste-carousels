@@ -4,8 +4,8 @@
   "pages": {
     "contribution": [
       "Oon and Subramaniam asked ==166 physics teachers== in Singapore for one way to encourage more students to study physics at university.",
-      "From 11 categories, ==reviewing the school physics curriculum== and publicising physics careers ranked highest.",
-      "Five suggestions, including making physics fun, accounted for ==75% of all recommendations==."
+      "Their responses, analysed qualitatively, formed ==11 categories of suggestions==.",
+      "The top three were ==reviewing the school physics curriculum==, publicising diverse physics careers and improving graduates’ career prospects."
     ],
     "today": [
       "The paper turned to ==physics teachers’ own ideas== for reversing declining enrolment.",
@@ -18,7 +18,7 @@
     "long_text": null
   },
   "source_notes": {
-    "contribution": "PDF: 166 teachers and the open-ended question (p. 279); 11 categories, curriculum review and careers ranked highest (abstract; Table 2); top five = 75% (p. 281).",
+    "contribution": "PDF: 166 teachers and the open-ended question (p. 279); 11 categories (abstract; p. 280); top three by weighting: curriculum review 0.24, publicizing careers 0.19, career prospects 0.14 (Table 2; Figure 1). Bullet 3 revised at the Editor's request, 2026-12-07 (no percentage).",
     "today": "Bullet 1 condenses the paper's stated aim (p. 278). Bullets 2-3 are a DRAFT reflection written by Claude for the Editor to confirm or replace.",
     "caption": "House caption style; facts from the published abstract. Question drafted by Claude."
   }
