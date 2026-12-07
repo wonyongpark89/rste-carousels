@@ -21,7 +21,7 @@ Approval is per DOI and must come from the Editor typing it in this chat. Never 
 1. `prepare-publish <DOI>`. This checks approval and file hashes, copies the PDF and cover (slide 1) into `C:/Users/wp1c21/rste-carousels/carousels/<DOI suffix>/` and prints the Buffer payload. Buffer cannot take local files; it needs public URLs.
 2. Confirm with the Editor, then commit and push that repo (GitHub Pages, served at `https://www.wonyongpark.com/rste-carousels/`). Wait until both URLs return 200, then run `record-hosted <DOI> <pdf_url> <cover_url>`.
 3. Buffer MCP: `get_channel` for `6ad29a21778b240e2f2fd578` and check that it is the **Research in Science & Technological Education LinkedIn Page**, not a personal profile. If it is anything else, stop.
-4. Buffer `create_post`: that `channelId`, `schedulingType: "automatic"`, `mode: "shareNow"` or `"addToQueue"` (as the Editor chose), `text` = the caption file verbatim, `assets: [{document: {url, title, thumbnailUrl}}]`.
+4. Buffer `create_post`: that `channelId`, `schedulingType: "automatic"`, `mode: "shareNow"` or `"addToQueue"` (as the Editor chose), `text` = the caption file verbatim, `assets: [{document: {url, title, thumbnailUrl}}]`. The document `title` is the short author label from the payload (e.g. "Chung & Liu (2026)", "Liu et al. (2026)"), never the full article title.
 5. Only after Buffer returns the post: run `record-buffer <DOI> <post id> <Buffer status> [post URL]`. `sent` is recorded as published; anything else (buffer/scheduled) as queued. If the post fails, record nothing and report the error.
 
 Never run the publishing steps in a scheduled run. `approve`, `revise`, `reject` and `prepare-publish` refuse while `pipeline/.scheduled-run` exists.

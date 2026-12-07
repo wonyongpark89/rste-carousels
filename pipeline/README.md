@@ -35,6 +35,8 @@ For each `new` DOI, Claude follows the `rste-article-carousel` skill unchanged: 
 
 Folder naming is unchanged: `article-carousels/<First author> - <first six title words>/`, because the Editor found DOI-named folders hard to recognise. The register maps each DOI to its folder, and every `metadata.json` holds the DOI.
 
+The LinkedIn document title in the Buffer payload is a short author label (`Chung & Liu (2026)`, `Liu et al. (2026)`) built by `doc_title()` in `rste_pipeline.py`, not the full article title, so the carousel header stays compact.
+
 ## Approval and publishing
 
 See `../CLAUDE.md`. Approval locks the files by hash; any later change voids it. Publishing hosts the PDF and cover in the public `rste-carousels` GitHub Pages repo, posts through the Buffer MCP to the RSTE LinkedIn **Page** channel, and records the Buffer post ID and status only after Buffer confirms.

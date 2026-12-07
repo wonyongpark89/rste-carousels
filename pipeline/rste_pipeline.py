@@ -529,6 +529,27 @@ def cmd_reject(doi, reason):
 
 # ---------- hosting and Buffer ----------
 
+def doc_title(rec):
+    """Short LinkedIn document title, e.g. 'Chung & Liu (2026)' or 'Liu et al. (2026)'.
+    LinkedIn shows this above the carousel; the full article title took too much space."""
+    fams = []
+    meta = sorted((PROJECT / rec["folder"]).glob("*-metadata.json")) if rec.get("folder") else []
+    if meta:
+        try:
+            fams = [a.get("family") or a.get("name", "").split()[-1]
+                    for a in json.loads(meta[0].read_text(encoding="utf-8")).get("authors", [])]
+        except (ValueError, IndexError, OSError):
+            fams = []
+    if not fams:
+        fams = [a.split()[-1] for a in rec.get("authors") or [] if a.split()]
+    fams = [f for f in fams if f]
+    if not fams:
+        return rec.get("title") or rec["doi"]
+    who = fams[0] if len(fams) == 1 else f"{fams[0]} & {fams[1]}" if len(fams) == 2 else f"{fams[0]} et al."
+    year = (rec.get("online_date") or "")[:4]
+    return f"{who} ({year})" if year else who
+
+
 def host_copy(doi, rec, copy=True):
     """Copy the PDF and cover (slide 1) into the public host repo. Returns (dest, git command, payload).
     With copy=False only the URLs and payload are worked out."""
@@ -547,7 +568,7 @@ def host_copy(doi, rec, copy=True):
         "channelId": CONFIG["buffer_channel_id"],
         "schedulingType": "automatic",
         "text": caption,
-        "assets": [{"document": {"url": f"{base}/{pdf.name}", "title": rec.get("title") or prefix,
+        "assets": [{"document": {"url": f"{base}/{pdf.name}", "title": doc_title(rec),
                                  "thumbnailUrl": f"{base}/{prefix}-cover.png"}}],
     }
     git = (f'git -C "{host}" add carousels/{suffix} && git -C "{host}" commit -m "Add {prefix} carousel ({doi})" '

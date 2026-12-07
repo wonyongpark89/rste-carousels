@@ -31,7 +31,7 @@ Register: `rste-pipeline/register.json`. CLI: `python rste-pipeline/rste_pipelin
    - `... stage-hosting <DOI>` copies the PDF and page-1 PNG (as the cover/thumbnail) into `~/rste-carousels/carousels/<DOI suffix>/`.
    - Pushing to GitHub publishes those files at `https://www.wonyongpark.com/rste-carousels/carousels/<suffix>/`. Ask the Editor before `git -C ~/rste-carousels add -A && git commit -m "Add <name> carousel (<DOI>)" && git push`.
    - Wait for GitHub Pages, then `... mark-hosted <DOI>` (checks both URLs return 200).
-5. `... buffer-payload <DOI> --mode shareNow|addToQueue` prints the exact `create_post` arguments: the caption text verbatim, and a LinkedIn `document` asset (PDF URL, title, thumbnail URL).
+5. `... buffer-payload <DOI> --mode shareNow|addToQueue` prints the exact `create_post` arguments: the caption text verbatim, and a LinkedIn `document` asset (PDF URL, title, thumbnail URL). The document title is a short author label such as "Chung & Liu (2026)" or "Liu et al. (2026)", not the article title; use it as printed.
 6. Show the Editor the channel name, mode and first line of the caption, and get a final yes. Then call Buffer `create_post` with those arguments. If the article already has a Buffer draft (`buffer_draft.id`), pass it as `draftId` so it is converted rather than duplicated.
 7. From Buffer's response, record: `... record-publish <DOI> --mode <mode> --post-id <id> --status <status> [--post-url <url>]`. `shareNow` with status `sent` marks it `published`; anything else marks it `queued`. If Buffer returns an error, record nothing and report it.
 8. For a queued post, a later session can `get_post` it and, once sent, record `published` with the LinkedIn URL.
