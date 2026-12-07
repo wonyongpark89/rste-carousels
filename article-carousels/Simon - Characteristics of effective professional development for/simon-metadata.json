@@ -103,9 +103,10 @@
   },
   "buffer": {
     "post_id": "6b1604b1e64ea5ccb4fbabf3",
-    "status": "scheduled",
+    "status": "draft",
     "due_at": "2027-05-18T14:00Z",
     "channel": "Research in Science & Technological Education (LinkedIn Page)",
-    "approved": "Editor approved in chat, 2026-12-07 ('send all to buffer'), including Claude's draft page 3 and caption"
+    "approved": "Editor approved in chat, 2026-12-07 ('send all to buffer'), including Claude's draft page 3 and caption",
+    "note": "Moved from scheduled to draft at the Editor's request, 2026-12-07."
   }
 }
