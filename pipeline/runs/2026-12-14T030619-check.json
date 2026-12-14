@@ -1,0 +1,23 @@
+{
+  "started": "2026-12-14T03:05:32Z",
+  "scheduled": true,
+  "dry_run": false,
+  "first_run": false,
+  "sources": {
+    "tandf_rss": "ok (102 items)",
+    "crossref": "ok (7 works created since 2026-10-08)"
+  },
+  "new": [
+    "10.1080/02635143.2026.2774729"
+  ],
+  "manual": [],
+  "issue_assigned": [],
+  "skipped": [
+    {
+      "doi": "10.1080/02635143.2026.2777135",
+      "why": "not a research article (journal-article: 'Correction')"
+    }
+  ],
+  "outcome": "1 new, 0 for manual review, 1 skipped.",
+  "finished": "2026-12-14T03:06:19Z"
+}

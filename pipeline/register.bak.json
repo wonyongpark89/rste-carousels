@@ -4,11 +4,11 @@
     "baseline_date": "2026-10-16",
     "journal": "Research in Science & Technological Education",
     "note": "First run recorded every article then visible as baseline; no posts generated for them.",
-    "last_success": "2026-11-23T03:06:43Z",
-    "last_run": "2026-11-23T03:06:43Z",
+    "last_success": "2026-12-14T03:06:19Z",
+    "last_run": "2026-12-14T03:06:19Z",
     "last_sources": {
-      "tandf_rss": "ok (121 items)",
-      "crossref": "ok (7 works created since 2026-09-17)"
+      "tandf_rss": "ok (102 items)",
+      "crossref": "ok (7 works created since 2026-10-08)"
     }
   },
   "articles": {
@@ -3578,6 +3578,84 @@
       "buffer_draft_status": "draft",
       "pdf_url": "https://www.wonyongpark.com/rste-carousels/carousels/02635143.2026.2755470/chung-carousel.pdf",
       "cover_url": "https://www.wonyongpark.com/rste-carousels/carousels/02635143.2026.2755470/chung-cover.png"
+    },
+    "10.1080/02635143.2026.2774729": {
+      "doi": "10.1080/02635143.2026.2774729",
+      "title": "Fostering scientific literacy: a content analysis and exploration of international primary science curricula",
+      "authors": [
+        "Cliona Murphy",
+        "Orla Kelly",
+        "Nicola Broderick"
+      ],
+      "online_date": "2026-12-09",
+      "volume": null,
+      "issue": null,
+      "type": "journal-article",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2026.2774729",
+      "seen_in": [
+        "tandf_rss",
+        "crossref"
+      ],
+      "first_detected": "2026-12-14T03:05:32Z",
+      "status": "pending_approval",
+      "events": [
+        {
+          "at": "2026-12-14T03:06:19Z",
+          "event": "detected",
+          "status": "new",
+          "why": "first online publication detected"
+        },
+        {
+          "at": "2026-12-14T03:06:46Z",
+          "event": "draft_recorded",
+          "folder": "article-carousels/Murphy - Fostering scientific literacy a content analysis",
+          "provisional": true
+        }
+      ],
+      "folder": "article-carousels/Murphy - Fostering scientific literacy a content analysis",
+      "files": {
+        "pdf": "article-carousels/Murphy - Fostering scientific literacy a content analysis/murphy-carousel.pdf",
+        "caption": "article-carousels/Murphy - Fostering scientific literacy a content analysis/murphy-caption.txt",
+        "cover": "article-carousels/Murphy - Fostering scientific literacy a content analysis/murphy-slide-1.png"
+      },
+      "hashes": {
+        "pdf": "4c133452552b725f0c76387472d9cf3a5a1f67a1b028e8889be23840590ff223",
+        "caption": "f7c4d22f7e2d0fd2fd9df7e3946601f0d6320e7e321fc250e7cd787b1afbf5e6",
+        "cover": "616e757d53ed7c4a1a3338d939c365beffdb0710031c5d244a6d951be336f058"
+      },
+      "provisional": {
+        "created": "2026-12-14",
+        "unverified": [
+          "abstract (OpenAlex reconstruction, headings restored)",
+          "affiliation_first and affiliation_display (Crossref short form, not the full published affiliation)",
+          "keywords (OpenAlex; no publisher keywords)"
+        ],
+        "action": "Compare the abstract and affiliations with the tandfonline page before approving; if they differ, 'Revise' with the published wording."
+      }
+    },
+    "10.1080/02635143.2026.2777135": {
+      "doi": "10.1080/02635143.2026.2777135",
+      "title": "Correction",
+      "authors": [],
+      "online_date": "2026-12-11",
+      "volume": null,
+      "issue": null,
+      "type": "journal-article",
+      "url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2026.2777135",
+      "seen_in": [
+        "tandf_rss",
+        "crossref"
+      ],
+      "first_detected": "2026-12-14T03:05:32Z",
+      "status": "skipped_non_article",
+      "events": [
+        {
+          "at": "2026-12-14T03:06:19Z",
+          "event": "detected",
+          "status": "skipped_non_article",
+          "why": "not a research article (journal-article: 'Correction')"
+        }
+      ]
     }
   }
 }

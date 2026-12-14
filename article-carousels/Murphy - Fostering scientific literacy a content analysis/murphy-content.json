@@ -1,0 +1,26 @@
+{
+  "doi": "10.1080/02635143.2026.2774729",
+  "pages": {
+    "investigate": [
+      "Scientific literacy is a central aim of science education, and ==science curricula have an important role== in achieving it.",
+      "The authors explored how scientific literacy is reflected in ==primary science curricula internationally==.",
+      "A ==content analysis of 12 curricula== examined scientific concepts, skills, competencies and pedagogical approaches."
+    ],
+    "find": [
+      "Curricula showed a ==strong emphasis on core scientific concepts==, inquiry-based learning and scientific skills and competencies.",
+      "They differed in how far they ==explicitly promote broader dimensions== of scientific literacy, including critical engagement with societal issues.",
+      "Drawing on three visions of scientific literacy, the authors ==propose recommendations== for future primary science curricula."
+    ]
+  },
+  "caption": {
+    "emoji": "🌍",
+    "question": "How well do primary science curricula around the world prepare children to engage critically with science?",
+    "intro": "Murphy, Kelly and Broderick conducted a **content analysis of 12 international primary science curricula** to explore how they reflect scientific literacy.",
+    "hashtags": ["ScienceEducation", "ScientificLiteracy", "PrimaryScience", "Curriculum", "CurriculumAnalysis", "InquiryBasedLearning", "ComparativeEducation", "SocioScientificIssues", "EducationalResearch"]
+  },
+  "source_notes": {
+    "investigate": "Abstract sentences on the aim of scientific literacy, the role of curricula, the study's purpose and the content analysis method.",
+    "find": "Abstract sentences on findings (emphasis, differences) and the recommendations drawing on three visions of scientific literacy.",
+    "caption": "Abstract sentences on the study's purpose and method."
+  }
+}

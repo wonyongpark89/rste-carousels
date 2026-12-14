@@ -1,14 +1,14 @@
-# RSTE new-article check - 2026-12-07 03:05 UTC
+# RSTE new-article check - 2026-12-14 03:06 UTC
 
 - Run type: scheduled
-- Outcome: 0 new, 0 for manual review, 0 skipped.
-- Source tandf_rss: ok (100 items)
-- Source crossref: ok (6 works created since 2026-10-01)
+- Outcome: 1 new, 0 for manual review, 1 skipped.
+- Source tandf_rss: ok (102 items)
+- Source crossref: ok (7 works created since 2026-10-08)
 - Nothing was published or queued. Buffer drafts, if any, are listed below.
 
 ## Newly detected articles
 
-- None.
+- 10.1080/02635143.2026.2774729  [pending_approval]  Murphy - Fostering scientific literacy: a content analysis and exploration of international primary science curricula  (online 2026-12-09)
 
 ## Drafts awaiting approval
 
@@ -40,6 +40,12 @@
     - caption: `article-carousels/Chung - Enhancing science learning through choice and/chung-caption.txt`
     - cover: `article-carousels/Chung - Enhancing science learning through choice and/chung-slide-1.png`
     - PROVISIONAL: built without the publisher page. Compare the abstract and affiliations with the tandfonline page before approving; if they differ, 'Revise' with the published wording. Unverified: abstract (OpenAlex reconstruction, headings restored); affiliation_first and affiliation_display (Crossref short form, not the full published affiliation); keywords (OpenAlex; no publisher keywords).
+- 10.1080/02635143.2026.2774729  [pending_approval]  Murphy - Fostering scientific literacy: a content analysis and exploration of international primary science curricula  (online 2026-12-09)
+    - Buffer draft: 6b1f5d884e5641fbccfe17af
+    - pdf: `article-carousels/Murphy - Fostering scientific literacy a content analysis/murphy-carousel.pdf`
+    - caption: `article-carousels/Murphy - Fostering scientific literacy a content analysis/murphy-caption.txt`
+    - cover: `article-carousels/Murphy - Fostering scientific literacy a content analysis/murphy-slide-1.png`
+    - PROVISIONAL: built without the publisher page. Compare the abstract and affiliations with the tandfonline page before approving; if they differ, 'Revise' with the published wording. Unverified: abstract (OpenAlex reconstruction, headings restored); affiliation_first and affiliation_display (Crossref short form, not the full published affiliation); keywords (OpenAlex; no publisher keywords).
 
 ## Needs manual attention
 
@@ -51,14 +57,14 @@
 
 ## Skipped this run
 
-- None.
+- 10.1080/02635143.2026.2777135: not a research article (journal-article: 'Correction')
 
 ## Already processed
 
 - 10.1080/02635143.2026.2731035  [pre_existing]  Mesci - Automated assessment of the nature of scientific inquiry (NOSI) using machine learning and transformer-based language models  (online 2026-09-09) - folder `article-carousels/Mesci - Automated assessment of the nature of` - Buffer draft 6ad29d4b1694d771d50a778b created before this pipeline existed.
 - 10.1080/02635143.2026.2657036  [pre_existing]  Neubauer-Hametner - Profiles of inquiry-based instructional strategies in Austrian primary school science education  (online 2026-05-19) - folder `article-carousels/Neubauer-Hametner - Profiles of inquiry-based instructional strategies in`
 
-Baseline/skipped articles in register (no post planned): 116. To post one anyway: `python pipeline/rste_pipeline.py enqueue <DOI>`.
+Baseline/skipped articles in register (no post planned): 117. To post one anyway: `python pipeline/rste_pipeline.py enqueue <DOI>`.
 
 ## Commands for an interactive session
 

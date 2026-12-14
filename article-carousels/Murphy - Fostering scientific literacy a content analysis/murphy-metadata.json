@@ -1,0 +1,75 @@
+{
+  "doi": "10.1080/02635143.2026.2774729",
+  "doi_url": "https://doi.org/10.1080/02635143.2026.2774729",
+  "publisher_url": "https://www.tandfonline.com/doi/full/10.1080/02635143.2026.2774729",
+  "journal": "Research in Science & Technological Education",
+  "title": "Fostering scientific literacy: a content analysis and exploration of international primary science curricula",
+  "type": "journal-article",
+  "published_online": "2026-12-09",
+  "published_print": null,
+  "volume": null,
+  "issue": null,
+  "pages": "1-20",
+  "authors": [
+    {
+      "name": "Cliona Murphy",
+      "given": "Cliona",
+      "family": "Murphy",
+      "orcid": "https://orcid.org/0000-0002-6251-5785",
+      "affiliation_crossref": "Dublin City University",
+      "affiliation_first": "Dublin City University, Dublin, Ireland",
+      "affiliation_display": "Dublin City University, Ireland"
+    },
+    {
+      "name": "Orla Kelly",
+      "given": "Orla",
+      "family": "Kelly",
+      "orcid": "https://orcid.org/0000-0001-9139-7792",
+      "affiliation_crossref": "Dublin City University",
+      "affiliation_first": "Dublin City University, Dublin, Ireland",
+      "affiliation_display": "Dublin City University, Ireland"
+    },
+    {
+      "name": "Nicola Broderick",
+      "given": "Nicola",
+      "family": "Broderick",
+      "orcid": "https://orcid.org/0000-0001-5926-0331",
+      "affiliation_crossref": "Dublin City University",
+      "affiliation_first": "Dublin City University, Dublin, Ireland",
+      "affiliation_display": "Dublin City University, Ireland"
+    }
+  ],
+  "abstract": {
+    "text": "Developing scientific literacy is a central aim of science education and is essential for enabling young people to develop the knowledge, skills, and values needed to understand and engage critically with scientific issues in their everyday lives. Science curricula have an important role to play in achieving this aim. This study explores how scientific literacy is reflected in primary science curricula internationally. A content analysis of 12 international primary science curricula was conducted. The analysis examined the scientific concepts, skills, competencies, and pedagogical approaches that support meaningful engagement with science learning. The findings indicate a strong emphasis across curricula on core scientific concepts, inquiry-based learning, and the development of scientific skills and competencies. Differences emerged, however, in the extent to which curricula explicitly promote broader dimensions of scientific literacy, including critical engagement with science-related societal issues. Drawing on three visions of scientific literacy, recommendations are proposed for the future development and implementation of primary science curricula globally, with a particular focus on fostering critical and scientific literacy and equipping students to engage thoughtfully with complex scientific and societal challenges.",
+    "source": "https://api.openalex.org/works/doi:10.1080/02635143.2026.2774729 (reconstructed; unverified)"
+  },
+  "publisher_keywords": [],
+  "openalex_keywords": [
+    "scientific literacy",
+    "international curriculum comparison",
+    "inquiry-based learning",
+    "science education policy"
+  ],
+  "sources": [
+    {
+      "what": "title, authors, author order, ORCID, short affiliations, dates",
+      "url": "https://api.crossref.org/works/10.1080/02635143.2026.2774729",
+      "retrieved": "2026-12-14"
+    },
+    {
+      "what": "abstract (reconstructed), keywords",
+      "url": "https://api.openalex.org/works/doi:10.1080/02635143.2026.2774729",
+      "retrieved": "2026-12-14"
+    }
+  ],
+  "missing": [],
+  "provisional": {
+    "created": "2026-12-14",
+    "unverified": [
+      "abstract (OpenAlex reconstruction, headings restored)",
+      "affiliation_first and affiliation_display (Crossref short form, not the full published affiliation)",
+      "keywords (OpenAlex; no publisher keywords)"
+    ],
+    "action": "Compare the abstract and affiliations with the tandfonline page before approving; if they differ, 'Revise' with the published wording."
+  }
+}

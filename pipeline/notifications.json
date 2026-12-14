@@ -31,6 +31,10 @@
     "draft:10.1080/02635143.2026.2755470:6af1393d0361dbda74b42dd6": {
       "at": "2026-11-09T03:08:59Z",
       "gmail_message_id": "1a1be47ba8294726"
+    },
+    "draft:10.1080/02635143.2026.2774729:6b1f5d884e5641fbccfe17af": {
+      "at": "2026-12-14T03:08:07Z",
+      "gmail_message_id": "1a27285880671f02"
     }
   },
   "attempts": [
@@ -95,6 +99,18 @@
       ],
       "keys": [
         "draft:10.1080/02635143.2026.2755470:6af1393d0361dbda74b42dd6"
+      ]
+    },
+    {
+      "at": "2026-12-14T03:08:07Z",
+      "result": "sent",
+      "gmail_message_id": "1a27285880671f02",
+      "subject": "[RSTE LinkedIn] 1 post ready for review",
+      "to": [
+        "wypark5121@gmail.com"
+      ],
+      "keys": [
+        "draft:10.1080/02635143.2026.2774729:6b1f5d884e5641fbccfe17af"
       ]
     }
   ]
